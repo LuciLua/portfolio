@@ -1,4 +1,4 @@
-import { PropsWithChildren, ReactNode, ReactPropTypes } from "react"
+import type { ReactNode } from "react"
 
 export function HomepageWrap({
   children,
@@ -15,7 +15,7 @@ export function HomepageWrap({
     return (
       <div
         id={id}
-        className={`flex justify-center items-center mx-auto w-full max-w-[1300px] py-[20px] px-[10px] ${className}`}
+        className={`flex justify-center items-center mx-auto w-full max-w-325 py-5 px-2.5 ${className}`}
       >
         {children}
       </div>
@@ -24,7 +24,7 @@ export function HomepageWrap({
     return (
       <div
         id={id}
-        className={`mx-auto w-full  py-[20px] px-[10px] justify-center items-center h-fit relative ${className}`}
+        className={`mx-auto w-full py-5 px-2.5 justify-center items-center h-fit relative ${className}`}
       >
         {children}
       </div>
