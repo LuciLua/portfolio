@@ -7,7 +7,7 @@ export function Footer() {
   const { lang, translations } = useTranslation()
 
   return (
-    <footer className="bg-[var(--bg-default)] text-[--text-default] w-full min-h-fit border-t-[1px] border-t-[var(--lines_contrast)] flex justify-center items-center bottom-0 relative xl:h-[140px]">
+    <footer className="bg-[var(--bg-default)] text-[var(--text-default)] w-full min-h-fit border-t-[1px] border-t-[var(--lines_contrast)] flex justify-center items-center bottom-0 relative xl:h-[140px]">
       <div className="flex flex-col items-center w-full max-w-[1300px] h-fit">
         <div className="flex py-4 w-full justify-between p-5">
           <ul className="flex gap-4 xl:flex-row flex-col">
@@ -79,12 +79,18 @@ export function Footer() {
               </Link>
             </li>
             <li>
-              <Link className="hover:underline" href={`/${lang}/services/budget`}>
+              <Link
+                className="hover:underline"
+                href={`/${lang}/services/budget`}
+              >
                 {translations.menu.budget}
               </Link>
             </li>
             <li>
-              <Link className="hover:underline" href={`/${lang}/services/plans`}>
+              <Link
+                className="hover:underline"
+                href={`/${lang}/services/plans`}
+              >
                 {translations.menu.plans}
               </Link>
             </li>
@@ -95,11 +101,11 @@ export function Footer() {
             </li>
           </ul>
           <ul>
-            <li className="font-[500]">Updated Jan 17, 2024</li>
+            <li className="font-[500]">Updated Dec 31, 2026</li>
           </ul>
         </div>
         <div className="pt-[20px] pb-[10px] xl:flex-row flex-col">
-          <p>LuciLua@2024 | All rights reserved</p>
+          <p>LuciLua@2027 | All rights reserved</p>
         </div>
       </div>
     </footer>

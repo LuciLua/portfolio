@@ -6,4 +6,8 @@ module.exports =
         locales: ['en', 'pt', 'fr'],
         defaultLocale: 'en',
     },
+    images: {
+        qualities: [50, 75],
+    },
+
 }

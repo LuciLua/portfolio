@@ -1,3 +1,4 @@
+
 "use client"
 
 import { ToastContainer } from "react-toastify"
@@ -10,22 +11,21 @@ import { ModalContextProvider } from "../contexts/ModalContext"
 import { MenuStateColorProvider } from "../contexts/MenuStateColor"
 import { ThemeContextProvider } from "../contexts/ThemeContext"
 
-export function Providers({ children, params }) {
+export function Providers({ children, locale }) {
   const dic = dictionaries()
+
   return (
-    <>
-      <NextIntlClientProvider locale="pt" messages={dic}>
-        <ThemeContextProvider>
-          <TranslationContextProvider params={params}>
-            <MenuStateColorProvider>
-              <ModalContextProvider>
-                {children}
-                <ToastContainer className={"z-40"} />
-              </ModalContextProvider>
-            </MenuStateColorProvider>
-          </TranslationContextProvider>
-        </ThemeContextProvider>
-      </NextIntlClientProvider>
-    </>
+    <NextIntlClientProvider locale={locale} messages={dic}>
+      <ThemeContextProvider>
+        <TranslationContextProvider locale={locale}>
+          <MenuStateColorProvider>
+            <ModalContextProvider>
+              {children}
+              <ToastContainer className="z-40" />
+            </ModalContextProvider>
+          </MenuStateColorProvider>
+        </TranslationContextProvider>
+      </ThemeContextProvider>
+    </NextIntlClientProvider>
   )
 }

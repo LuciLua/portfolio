@@ -24,12 +24,16 @@ export default function Menu() {
 
   return (
     <div
-      className={`min-w-[100vw] w-full h-[70px] backdrop-blur-[12px] flex justify-center fixed z-40 transition-[1s] ${menuStateColor ? hiddenMenuStateColor() : visibleMenuStateColor()
-        }`}
+      className={`min-w-[100vw] w-full h-[70px] backdrop-blur-[12px] flex justify-center fixed z-40 transition-[1s] ${
+        menuStateColor ? hiddenMenuStateColor() : visibleMenuStateColor()
+      }`}
     >
       <div className="list-none flex justify-between w-full max-w-[1300px] h-full  items-center px-[10px]">
         <ul className="flex h-full justify-center items-center gap-5">
-          <li className="flex flex-col justify-center leading-[20px]" aria-label="logo">
+          <li
+            className="flex flex-col justify-center leading-[20px]"
+            aria-label="logo"
+          >
             <h1 className="text-[22px] font-black">LuciLua /{">"}</h1>
             <Link
               title="logo: back to home"
@@ -133,9 +137,7 @@ export default function Menu() {
                     {translations.menu.primary_btn}
                   </Link>
                 </li>
-                <li
-                  className="w-full"
-                  onClick={() => setOpenMenu(false)}>
+                <li className="w-full" onClick={() => setOpenMenu(false)}>
                   <Link
                     title={translations.menu.homepage}
                     aria-label={translations.menu.homepage}
@@ -149,7 +151,8 @@ export default function Menu() {
                   title={translations.menu.projects}
                   aria-label={translations.menu.projects}
                   className="w-full"
-                  onClick={() => setOpenMenu(false)}>
+                  onClick={() => setOpenMenu(false)}
+                >
                   <Link
                     title={translations.menu.projects}
                     aria-label={translations.menu.projects}
@@ -163,7 +166,8 @@ export default function Menu() {
                   title={translations.menu.about}
                   aria-label={translations.menu.about}
                   className="w-full h-full"
-                  onClick={() => setOpenMenu(false)}>
+                  onClick={() => setOpenMenu(false)}
+                >
                   <Link
                     title={translations.menu.about}
                     aria-label={translations.menu.about}
@@ -188,7 +192,8 @@ export default function Menu() {
                   title={translations.menu.services}
                   aria-label={translations.menu.services}
                   className="w-full h-full"
-                  onClick={() => setOpenMenu(false)}>
+                  onClick={() => setOpenMenu(false)}
+                >
                   <Link
                     title={translations.menu.services}
                     aria-label={translations.menu.services}
@@ -202,7 +207,8 @@ export default function Menu() {
                   title={translations.menu.plans}
                   aria-label={translations.menu.plans}
                   className="w-full h-full"
-                  onClick={() => setOpenMenu(false)}>
+                  onClick={() => setOpenMenu(false)}
+                >
                   <Link
                     title={translations.menu.plans}
                     aria-label={translations.menu.plans}
@@ -216,7 +222,8 @@ export default function Menu() {
                   title={translations.menu.budget}
                   aria-label={translations.menu.budget}
                   className="w-full h-full"
-                  onClick={() => setOpenMenu(false)}>
+                  onClick={() => setOpenMenu(false)}
+                >
                   <Link
                     title={translations.menu.budget}
                     aria-label={translations.menu.budget}
@@ -226,8 +233,11 @@ export default function Menu() {
                     {translations.menu.budget}
                   </Link>
                 </li>
-                <li className="w-full h-full" title="toggle theme"
-                  aria-label="toggle theme">
+                <li
+                  className="w-full h-full"
+                  title="toggle theme"
+                  aria-label="toggle theme"
+                >
                   <button
                     title="toggle theme"
                     aria-label="toggle theme"

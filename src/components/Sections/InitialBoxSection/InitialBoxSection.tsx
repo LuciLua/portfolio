@@ -5,12 +5,14 @@ import { MailCopy } from "./InitialBoxContents/MainCopy"
 import { Footer } from "./InitialBoxContents/Footer"
 
 export async function InitialBoxSection() {
-
   // await new Promise(resolve => {setTimeout(resolve, 2000)})
 
   return (
-    <HomepageWrap type="strict" className="xl:min-h-[900px] pt-[120px] justify-center">
-      <div className="border-[var(--lines-contrast)] bg-[var(--bg-default)] text-[var(--text-default)] border-[3px] max-w-[1300px] w-full h-fit min-h-[300px] flex flex-col ">
+    <HomepageWrap
+      type="strict"
+      className="xl:min-h-[900px] pt-[120px] justify-center"
+    >
+      <div className="border-[var(--lines-contrast)] bg-[var(--bg-default)] text-[var(--text-default)] border-[3px] max-w-[1300px] w-full h-fit min-h-[300px] flex flex-col">
         <div className="flex xl:flex-row flex-col xl:max-h-[508px] xl:h-[508px] w-full relative  shadow-[-12px_0_12px_inset] shadow-[#00000014]">
           <div className="xl:border-r-[3px] xl:border-r-[var(--lines-contrast)] w-full h-full  flex flex-col px-5">
             <Texts />

@@ -1,5 +1,5 @@
 import { BiLogoAngular, BiLogoCss3, BiLogoGit, BiLogoGithub, BiLogoHtml5, BiLogoJavascript, BiLogoNodejs, BiLogoReact, BiLogoTailwindCss, BiLogoTypescript, BiLogoVuejs, BiWorld } from "react-icons/bi"
-import { SiAdobeindesign, SiExpress, SiMongodb, SiMysql, SiNextdotjs, SiNpm, SiPostgresql, SiPython } from "react-icons/si"
+import { Si99Designs, SiExpress, SiMongodb, SiMysql, SiNextdotjs, SiNpm, SiPostgresql, SiPython } from "react-icons/si"
 
 export const skills_backend = [
     {
@@ -90,7 +90,7 @@ export const skills_others = [
     },
     {
         label: "UI/UX Design",
-        icon: <SiAdobeindesign className="text-[30px]" />,
+        icon: <Si99Designs className="text-[30px]" />,
     },
 ]
 

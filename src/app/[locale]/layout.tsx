@@ -1,12 +1,15 @@
-import { Montserrat } from "next/font/google"
 import "../../styles/globals.css"
+import { Montserrat } from "next/font/google"
+import Menu from "../../components/Menu/Menu"
+import { Footer } from "../../components/Footer"
+
 import { Providers } from "../../components/Providers"
 import { ProjectModal } from "../../components/Modals/ProjectModal"
 import { CurriculumModal } from "../../components/Modals/CurriculumModal"
+
 import { notFound } from "next/navigation"
+
 import { Metadata } from "next"
-import Menu from "../../components/Menu/Menu"
-import { Footer } from "../../components/Footer"
 
 const montserrat = Montserrat({
   subsets: ["latin-ext"],
@@ -45,8 +48,10 @@ export const metadata: Metadata = {
   },
 }
 
-export default function root_layout({ children, params }) {
-  const { locale } = params
+export default async function root_layout({ children, params }) {
+
+  const { locale } = await params
+
   if (!locales.includes(locale)) {
     notFound()
   }
@@ -60,12 +65,15 @@ export default function root_layout({ children, params }) {
         <link rel="alternate" hrefLang="pt" href="https://lucilua.com.br/pt" />
         <link rel="alternate" hrefLang="en" href="https://lucilua.com.br/en" />
         <link rel="alternate" hrefLang="fr" href="https://lucilua.com.br/fr" />
-        <meta name="google-adsense-account" content="ca-pub-1035225397173431"/>
-        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1035225397173431"
-     crossOrigin="anonymous"></script>
+        <meta name="google-adsense-account" content="ca-pub-1035225397173431" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1035225397173431"
+          crossOrigin="anonymous"
+        ></script>
       </head>
       <body className={`${montserrat.className} custom-scrollbar`}>
-        <Providers params={params}>
+        <Providers locale={locale}>
           <Menu />
           {children}
           <ProjectModal />

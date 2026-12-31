@@ -1,41 +1,30 @@
+
 "use client"
 
 import { useMessages } from "next-intl"
-import { usePathname, useRouter } from "next/navigation"
-import { createContext, useEffect, useState } from "react"
+import { usePathname } from "next/navigation"
+import { createContext } from "react"
 
 export const TranslationContext = createContext<any>({})
 
-export function TranslationContextProvider({ children, params }) {
-  const [translation, setTranslation] = useState()
+export function TranslationContextProvider({ children, locale }) {
   const pathname = usePathname()
-  const router = useRouter()
-  const { pt, en, fr } = useMessages()
-  let translations: any
+  const messages = useMessages()
 
-  if (params.locale == "pt") {
-    translations = pt
-  }
-  if (params.locale == "en") {
-    translations = en
-  }
-  if (params.locale == "fr") {
-    translations = fr
-  }
-
-  let lang = params.locale
+  const translations = messages[locale]
 
   const pathname_split = pathname.split("/")
-  pathname_split[1] = lang
-  const currentPathname = pathname_split.join("/")
+  pathname_split[1] = locale
 
-  useEffect(() => {
-    setTranslation(translations)
-  }, [translation])
+  const currentPathname = pathname_split.join("/")
 
   return (
     <TranslationContext.Provider
-      value={{ translations, setTranslation, lang, currentPathname }}
+      value={{
+        translations,
+        lang: locale,
+        currentPathname,
+      }}
     >
       {children}
     </TranslationContext.Provider>

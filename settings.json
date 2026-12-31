@@ -1,0 +1,7 @@
+{
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "tailwindCSS.suggestions": true,
+  "tailwindCSS.experimental.configFile": "src/styles/globals.css"
+}

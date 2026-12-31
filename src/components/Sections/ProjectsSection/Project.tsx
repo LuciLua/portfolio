@@ -33,7 +33,7 @@ export function Project({ name, img, url, stack, description }) {
           placeholder="blur"
           blurDataURL="base64"
           fill
-          quality={50}
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           src={img}
           alt="image_project"
           className="object-contain  opacity-90  grayscale-[0.3] contrast-[1.1] brightness-[0.95] relative"
@@ -58,9 +58,9 @@ export function Project({ name, img, url, stack, description }) {
         <button
           className=" text-[var(--text-h2)] underline px-5 py-1 h-fit rounded-[3px] text-nowrap"
           onClick={() => {
-            toggleModalOpen(),
+            ;(toggleModalOpen(),
               setModalType("project"),
-              setModalContent({ name, img, url, stack, description })
+              setModalContent({ name, img, url, stack, description }))
           }}
         >
           {translations.projects.cards.primary_btn}
